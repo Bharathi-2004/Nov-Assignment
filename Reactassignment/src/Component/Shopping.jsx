@@ -42,7 +42,7 @@ function Shopping(){
                 <p className='font-semibold text-xl font-sans text-blue-750'>Premium Polo T-Shirt</p>
                 <b className='text-sky-600 text-2xl font-mono font-bold shadow-2xl'>₹299 </b><s className='text-gray-700 text-mauve-700 font-semibold'>₹499</s>
                 <p className='text-amber-400 font-bold text-md'>★ ★ ★ ★ ☆</p>
-                <button   type="button" className="bg-sky-600 text-white px-5 py-2 rounded-3xl mb-2">🛒 Add to Card</button>
+                <button   type="button" className="bg-sky-600 text-white px-5 py-2 rounded-3xl mb-2">🛒 Add to Cart</button>
                 </div>
                 <div className=' w-65 flex-col text-center bg-white rounded-3xl shadow-xl'>
                 <img src={Hdphone} 
@@ -51,16 +51,16 @@ function Shopping(){
                 <p className='font-semibold text-xl font-sans text-blue-750'>Wireless Headphones</p>
                 <b className='text-sky-600 text-2xl font-mono font-bold shadow-2xl'>₹999 </b><s className='text-gray-700 text-mauve-700 font-semibold'>₹1299</s>
                 <p className='text-amber-400 font-bold text-md'>★ ★ ★ ★ ⯪ </p>
-                <button   type="button" className="bg-sky-600 text-white px-5 py-2 rounded-3xl mb-2">🛒 Add to Card</button>
+                <button   type="button" className="bg-sky-600 text-white px-5 py-2 rounded-3xl mb-2">🛒 Add to Cart</button>
                 </div>
                 <div className=' w-65 flex-col text-center bg-white rounded-3xl shadow-xl'>
                 <img src={bottle} 
                 alt='Tshirt image'
                  className='h-50 w-60 mx-auto my-2 rounded-full'></img>
-                <p className='font-semibold text-xl font-sans text-blue-750'>Premium Polo T-Shirt</p>
+                <p className='font-semibold text-xl font-sans text-blue-750'>Premium Water Bottle</p>
                 <b className='text-sky-600 text-2xl font-mono font-bold shadow-2xl'>₹399 </b><s className='text-gray-700 text-mauve-700 font-semibold'>₹499</s>
                 <p className='text-amber-400 font-bold text-md'>★ ★ ★ ⯪ ☆ </p>
-                <button   type="button" className="bg-sky-600 text-white px-5 py-2 rounded-3xl mb-2">🛒 Add to Card</button>
+                <button   type="button" className="bg-sky-600 text-white px-5 py-2 rounded-3xl mb-2">🛒 Add to Cart</button>
                 </div>
                 </div>
     <div className="text-center bg-blue-200 shadow-2xl rounded-t-3xl py-3 mt-20">
